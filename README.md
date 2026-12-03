@@ -76,6 +76,8 @@ The application was developed to simplify the analysis process by presenting inf
 - Adding Multiple files for reading, also sorting date time
 
 
+### December 2026
+- Add Excel exporting for filtered views
 ---
 
 ## Author
