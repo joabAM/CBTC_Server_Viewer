@@ -45,6 +45,9 @@ The application was developed to simplify the analysis process by presenting inf
 
 ![silam](./images/image_3.png)
 
+### Excel EXPORT
+
+![excel](./images/image_4.png)
 
 ---
 
